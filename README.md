@@ -1,6 +1,8 @@
 # Taller 9 (Laboratorio)
 ## Construcción de programas usando arreglos unidimensionales
 
+#Integrantes
+## Anthony Ruiz, Maria Vargas
 Revisar los ejercicios propuestos en el proyecto de Netbeans denominado: **EjerciciosT9**
 
 ## Parte A (en el paquete **paquet01**)
