@@ -40,10 +40,11 @@ public class Ejercicio00 {
 
         for (int i = 0; i < promediosMateria1.length; i++) {
 
-            mensajeFinal = String.format("%sEstudiante:%s - promedio final: "
-                    + "%.4f\n",
+            mensajeFinal = String.format("%sEstudiante: %s - Materia 1: %.1f - Materia 2: %.1f - Promedio final: %.4f\n",
                     mensajeFinal,
                     estudiantes[i],
+                    promediosMateria1[i],
+                    promediosMateria2[i],
                     promediosFinales[i]);
         }
 
@@ -51,7 +52,7 @@ public class Ejercicio00 {
         /*
         
         Estudiante:Luis, materia 1: 8.10, materia 2: 7.9. Promedio final: 8,0000
-        */
+         */
     }
 
 }
